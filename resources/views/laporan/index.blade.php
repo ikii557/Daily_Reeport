@@ -25,4 +25,3 @@ Foto
 <button type="submit">Simpan</button>
 
 </form>
-
